@@ -26,6 +26,8 @@
 
   <body>
     <div id="app">
+      <label>Enter your age:</label>
+      <input v-model="age" />
       <div>{{message}}</div>
       <div>
         Can You Drive:
@@ -53,7 +55,7 @@
             age.value = 30;
           }, 5000);
 
-          return { message, canDrive };
+          return { message, canDrive, age };
         },
       };
 

@@ -1,8 +1,11 @@
-<script setup></script>
+<script setup>
+import { ref } from "vue";
+const heading = ref("Quote generator");
+</script>
 
 <template>
 	<header>
-		<h1>Quote generator</h1>
+		<h1>{{ heading }}</h1>
 	</header>
 </template>
 
